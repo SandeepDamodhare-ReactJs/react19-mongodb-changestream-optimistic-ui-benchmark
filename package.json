@@ -1,0 +1,17 @@
+{
+  "name": "react19-mongodb-changestream-optimistic-ui-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Empirical benchmark suite for React 19 + MongoDB Change Stream backpressure and optimistic UI reconciliation",
+  "scripts": {
+    "init:rs": "node mongo-setup/init-replica-set.js",
+    "start:server": "node server/src/index.js",
+    "bench:run": "node bench/run_matrix.js",
+    "bench:analyze": "python bench/analyze_results.py"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0",
+    "ws": "^8.18.0"
+  }
+}

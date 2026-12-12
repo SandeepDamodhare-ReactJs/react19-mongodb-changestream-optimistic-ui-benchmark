@@ -1,0 +1,245 @@
+[
+  {
+    "strategy": "S1",
+    "opsPerSec": 50,
+    "trial": 1,
+    "sent": 199,
+    "errors": 0,
+    "actualThroughput_ops_s": 39.4,
+    "timestamp": "2026-12-12T05:43:07.861Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 50,
+    "trial": 2,
+    "sent": 198,
+    "errors": 0,
+    "actualThroughput_ops_s": 39.46,
+    "timestamp": "2026-12-12T05:43:12.889Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 50,
+    "trial": 3,
+    "sent": 201,
+    "errors": 0,
+    "actualThroughput_ops_s": 40.1,
+    "timestamp": "2026-12-12T05:43:17.908Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 250,
+    "trial": 1,
+    "sent": 565,
+    "errors": 0,
+    "actualThroughput_ops_s": 112.77,
+    "timestamp": "2026-12-12T05:43:22.924Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 250,
+    "trial": 2,
+    "sent": 592,
+    "errors": 0,
+    "actualThroughput_ops_s": 118.12,
+    "timestamp": "2026-12-12T05:43:27.940Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 250,
+    "trial": 3,
+    "sent": 568,
+    "errors": 0,
+    "actualThroughput_ops_s": 113.35,
+    "timestamp": "2026-12-12T05:43:32.959Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 1000,
+    "trial": 1,
+    "sent": 971,
+    "errors": 0,
+    "actualThroughput_ops_s": 193.93,
+    "timestamp": "2026-12-12T05:43:37.970Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 1000,
+    "trial": 2,
+    "sent": 954,
+    "errors": 0,
+    "actualThroughput_ops_s": 190.65,
+    "timestamp": "2026-12-12T05:43:42.979Z"
+  },
+  {
+    "strategy": "S1",
+    "opsPerSec": 1000,
+    "trial": 3,
+    "sent": 966,
+    "errors": 0,
+    "actualThroughput_ops_s": 192.89,
+    "timestamp": "2026-12-12T05:43:47.993Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 50,
+    "trial": 1,
+    "sent": 202,
+    "errors": 0,
+    "actualThroughput_ops_s": 40.31,
+    "timestamp": "2026-12-12T05:43:53.008Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 50,
+    "trial": 2,
+    "sent": 202,
+    "errors": 0,
+    "actualThroughput_ops_s": 40.3,
+    "timestamp": "2026-12-12T05:43:58.024Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 50,
+    "trial": 3,
+    "sent": 184,
+    "errors": 0,
+    "actualThroughput_ops_s": 36.76,
+    "timestamp": "2026-12-12T05:44:03.034Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 250,
+    "trial": 1,
+    "sent": 601,
+    "errors": 0,
+    "actualThroughput_ops_s": 119.94,
+    "timestamp": "2026-12-12T05:44:08.051Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 250,
+    "trial": 2,
+    "sent": 582,
+    "errors": 0,
+    "actualThroughput_ops_s": 116.03,
+    "timestamp": "2026-12-12T05:44:13.072Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 250,
+    "trial": 3,
+    "sent": 610,
+    "errors": 0,
+    "actualThroughput_ops_s": 121.83,
+    "timestamp": "2026-12-12T05:44:18.084Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 1000,
+    "trial": 1,
+    "sent": 938,
+    "errors": 0,
+    "actualThroughput_ops_s": 187.3,
+    "timestamp": "2026-12-12T05:44:23.096Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 1000,
+    "trial": 2,
+    "sent": 906,
+    "errors": 0,
+    "actualThroughput_ops_s": 180.87,
+    "timestamp": "2026-12-12T05:44:28.109Z"
+  },
+  {
+    "strategy": "S2",
+    "opsPerSec": 1000,
+    "trial": 3,
+    "sent": 701,
+    "errors": 0,
+    "actualThroughput_ops_s": 139.98,
+    "timestamp": "2026-12-12T05:44:33.121Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 50,
+    "trial": 1,
+    "sent": 191,
+    "errors": 0,
+    "actualThroughput_ops_s": 37.69,
+    "timestamp": "2026-12-12T05:44:38.213Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 50,
+    "trial": 2,
+    "sent": 199,
+    "errors": 0,
+    "actualThroughput_ops_s": 39.59,
+    "timestamp": "2026-12-12T05:44:43.245Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 50,
+    "trial": 3,
+    "sent": 201,
+    "errors": 0,
+    "actualThroughput_ops_s": 40.11,
+    "timestamp": "2026-12-12T05:44:48.262Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 250,
+    "trial": 1,
+    "sent": 584,
+    "errors": 0,
+    "actualThroughput_ops_s": 116.52,
+    "timestamp": "2026-12-12T05:44:53.279Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 250,
+    "trial": 2,
+    "sent": 589,
+    "errors": 0,
+    "actualThroughput_ops_s": 117.56,
+    "timestamp": "2026-12-12T05:44:58.292Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 250,
+    "trial": 3,
+    "sent": 576,
+    "errors": 0,
+    "actualThroughput_ops_s": 115.08,
+    "timestamp": "2026-12-12T05:45:03.301Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 1000,
+    "trial": 1,
+    "sent": 966,
+    "errors": 0,
+    "actualThroughput_ops_s": 193.01,
+    "timestamp": "2026-12-12T05:45:08.311Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 1000,
+    "trial": 2,
+    "sent": 958,
+    "errors": 0,
+    "actualThroughput_ops_s": 191.37,
+    "timestamp": "2026-12-12T05:45:13.321Z"
+  },
+  {
+    "strategy": "S3",
+    "opsPerSec": 1000,
+    "trial": 3,
+    "sent": 1001,
+    "errors": 0,
+    "actualThroughput_ops_s": 199.92,
+    "timestamp": "2026-12-12T05:45:18.332Z"
+  }
+]
